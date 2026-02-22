@@ -1,0 +1,93 @@
+{
+  "subreddits": {
+    "starcitizen_guilds": {
+      "monitor_interval_minutes": 5,
+      "lfo_keywords": [
+        "looking for org",
+        "LFO",
+        "need an org",
+        "searching for org",
+        "looking for a group",
+        "solo player looking",
+        "new player looking for group",
+        "want to join an org",
+        "org recommendations",
+        "looking for crew"
+      ],
+      "lfo_flair_filter": [
+        "LFO",
+        "Looking for Org",
+        "Recruitment"
+      ],
+      "sentiment_enabled": false,
+      "compliance": {
+        "max_comments_per_day": 10,
+        "max_posts_per_week": 1,
+        "cooldown_after_comment_hours": 2,
+        "cooldown_after_post_hours": 168,
+        "allowed_actions": ["comment"]
+      }
+    },
+    "starcitizen": {
+      "monitor_interval_minutes": 10,
+      "lfo_keywords": [
+        "looking for org",
+        "LFO",
+        "need an org",
+        "solo player looking",
+        "new player looking for group"
+      ],
+      "lfo_flair_filter": [],
+      "sentiment_enabled": true,
+      "compliance": {
+        "max_comments_per_day": 5,
+        "max_posts_per_week": 0,
+        "cooldown_after_comment_hours": 4,
+        "cooldown_after_post_hours": 0,
+        "allowed_actions": ["comment"]
+      }
+    }
+  },
+  "sentiment_categories": {
+    "org_complaints": {
+      "keywords": [
+        "toxic org", "scam org", "terrible org", "worst org", "org drama",
+        "leadership drama", "kicked from org", "org fell apart", "dead org",
+        "inactive org", "left my org", "org is dying", "bad leadership"
+      ],
+      "weight": 1.0
+    },
+    "mechanic_frustration": {
+      "keywords": [
+        "broken", "bugged", "frustrated", "unplayable", "30k", "crash",
+        "server meshing", "desync", "rubber banding", "glitch", "lag",
+        "disconnected", "performance issues"
+      ],
+      "weight": 0.8
+    },
+    "feature_requests": {
+      "keywords": [
+        "wish they would", "cig should", "need to add", "feature request",
+        "roadmap", "when will", "hoping for", "would love to see",
+        "suggestion", "please add"
+      ],
+      "weight": 0.6
+    },
+    "positive_experience": {
+      "keywords": [
+        "love this game", "best experience", "amazing moment", "epic battle",
+        "great crew", "incredible view", "having fun", "beautiful",
+        "awesome session", "best mmo", "hooked"
+      ],
+      "weight": 0.5
+    },
+    "recruitment_feedback": {
+      "keywords": [
+        "recruitment spam", "too many orgs", "org recruitment", "stop recruiting",
+        "tired of invites", "org invite", "recruitment post", "spam recruiting",
+        "unsolicited invite"
+      ],
+      "weight": 0.9
+    }
+  }
+}
